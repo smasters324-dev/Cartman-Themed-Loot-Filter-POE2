@@ -178,6 +178,8 @@ Greater Exalted
 
 Perfect Currency
 
+Quality Currency
+
 Waystones
 ---------
 EC-Waystone
@@ -302,4 +304,4 @@ Rule:
 
 Reason:
 
-"What a pretty 
+"What a pretty jewel"
