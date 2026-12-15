@@ -2,13 +2,13 @@ TITAN EC FILTER
 ===============
 
 Version:
-v1.0 RELEASE
+v1.1 RELEASE
 
 Release Date:
 December 2026
 
 Filter Version:
-Titan_EC_VeryStrict_v1.0_RELEASE.filter
+Titan_EC_VeryStrict_v1.1_RELEASE.filter
 
 Project Status:
 Stable Production Build
@@ -36,7 +36,7 @@ Secondary Focus:
 
     General Endgame Play
 
-Titan EC v1.0 was built using the Warrior Focus
+Titan EC v1.1 was built using the Warrior Focus
 version of FilterBlade with VeryStrict settings.
 
 The filter works throughout endgame, however many
@@ -119,7 +119,7 @@ INSTALLATION
 
 1. Copy:
 
-    Titan_EC_VeryStrict_v1.0_RELEASE.filter
+    Titan_EC_VeryStrict_v1.1_RELEASE.filter
 
 to:
 
@@ -143,7 +143,7 @@ folder containing the MP3 files to:
 
 5. Select:
 
-    Titan_EC_VeryStrict_v1.0_RELEASE
+    Titan_EC_VeryStrict_v1.1_RELEASE
 
 --------------------------------------------------
 FEATURES
@@ -152,6 +152,7 @@ FEATURES
 Custom Cartman audio for:
 
 - Currency
+- Quality Currency
 - Keys
 - Ascendency
 - Waystones
@@ -177,29 +178,71 @@ EC-Shiny
     Jackpot and chase items.
 
 EC-Rune
-    Valuable runes.
+    Valuable runes and premium socketables.
 
 EC-SoulCore
-    Premium exchange-value soul cores.
+    Premium exchange-value Soul Cores.
 
 EC-RareJewels
     Diamond
     Time-Lost Diamond
     Timeless Jewel
 
-Current whitelist based on:
+    Current whitelist based on:
+    - Premium FilterBlade classification
+    - Active jewel-base trade ecosystems
+    - Long-term item desirability
 
-- Premium FilterBlade classification
-- Active jewel-base trade ecosystems
-- Long-term item desirability
-
-Subject to future league review.
+    Subject to future league review.
 
 EC-Exceptional
     Exceptional uniques and chase variants.
 
 EC-HeavyUtility
-    Gambling/chancing bases.
+    Gambling and chancing bases.
+
+EC-Quality
+    Quality currencies.
+
+    Includes:
+    - Blacksmith's Whetstone
+    - Armourer's Scrap
+    - Gemcutter's Prism
+    - Glassblower's Bauble
+    - Arcanist's Etcher
+
+EC-Waystone
+    Endgame Waystones.
+
+EC-Key
+    Pinnacle and Reliquary Keys.
+
+EC-Tablet
+    League and Atlas Tablets.
+
+EC-Essence
+    Premium Essence whitelist.
+
+EC-AbyssalEchoes
+    Omen of Abyssal Echoes.
+
+EC-OmenOfLight
+    Omen of Light.
+
+EC-AbyssalOmen
+    Premium Omen whitelist.
+
+EC-Ascendency
+    Ascendancy trial items.
+
+EC-DeliriumLiquid
+    Delirium liquid currencies.
+
+EC-WombGift
+    Wombgift currencies and variants.
+
+EC-Catalyst
+    Premium catalyst whitelist.
 
 --------------------------------------------------
 SOUL CORE POLICY
@@ -323,7 +366,7 @@ Recovery
 
 Restore:
 
-    Titan_EC_VeryStrict_v1.0_RELEASE.filter
+    Titan_EC_VeryStrict_v1.1_RELEASE.filter
 
 and restore the original:
 
@@ -370,6 +413,46 @@ Audio:
 - Sound pack reviewed.
 - Loudness analyzed using FFmpeg loudnorm.
 - No normalization changes required for v1.0.
+
+--------------------------------------------------
+v1.1 RELEASE
+
+Base:
+- FilterBlade VeryStrict
+- Warrior Focus
+
+Major Changes:
+- Added Quality Currency override family.
+- Restored EC-Quality audio assignments.
+- Completed full sound asset audit.
+
+Affected Items:
+- Blacksmith's Whetstone
+- Armourer's Scrap
+- Gemcutter's Prism
+- Glassblower's Bauble
+- Arcanist's Etcher
+
+Audio:
+- Restored missing Quality Currency cartman alerts.
+- Verified EC-Quality.mp3 assignment.
+- Verified all documented sound assets are assigned to active filter rules.
+- No additional missing sound families identified.
+
+Audit Results:
+- Full sound override review completed.
+- Sound dictionary validated against implementation.
+- Override architecture confirmed functional.
+
+Notes:
+- No filtering changes.
+- No economy mapping changes.
+- No visual styling changes.
+- No minimap icon changes.
+- Maintenance release focused on audio override completeness.
+
+Release Archive:
+    TitanECLootFilter_v1.1.zip
 
 --------------------------------------------------
 CREDITS
@@ -459,7 +542,7 @@ PACKAGE CONTENTS
 --------------------------------------------------
 
 Filter:
-    Titan_EC_VeryStrict_v1.0_RELEASE.filter
+    Titan_EC_VeryStrict_v1.1_RELEASE.filter
 
 Sound Pack:
     EC Filter
@@ -468,7 +551,12 @@ Documentation:
     README.txt
     ProjectStatus.txt
     Titan_EC_Migration_Checklist.txt
-    Titan_EC_UberStrictPlus_TestMatrix.txt
+    Titan_EC_Patches
+    Titan_EC_KnownIssues
+    Titan_EC_v1.1_Notes	
+    EC_SoundDictionary.txt	
+    Cartman_Sounds.txt	
+    VeryStrictFilterBase.filter
 
 --------------------------------------------------
 ENJOY
@@ -494,4 +582,4 @@ Future major changes should target:
 
     Titan_EC_UberStrict_v2.0
 
-rather than modifying the v1.0 release.
+rather than modifying the v1.1 release.
