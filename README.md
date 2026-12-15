@@ -182,21 +182,53 @@ Example use cases include:
 - Experimental filter blocks
 - Community-requested customizations
 
-### Future Planning
-
-Future development feedback and release planning will be tracked through:
-
-- `Titan_EC_v1.1_Notes.txt`
-
 ---
 
-## Audio Investigation Notes
+## v1.1 Changelog
 
-An investigation was conducted into alert volume levels during v1.0 testing.
+### Quality Currency Audio Restoration
 
-## v1.1 Maintenance Update
+Post-release testing identified a missing audio override family affecting several Quality Currency items.
 
-v1.1 restores a missing Quality Currency audio override family discovered during post-release testing.
+#### Fixed
+
+- Blacksmith's Whetstone
+- Armourer's Scrap
+- Gemcutter's Prism
+- Glassblower's Bauble
+- Arcanist's Etcher
+
+#### Changes
+
+- Added dedicated `EC-Quality.mp3` override assignments.
+- Restored Cartman audio alerts for all Quality Currency items.
+- Completed a full sound asset audit.
+
+#### Audit Results
+
+- Verified all documented sound assets are assigned to active filter rules.
+- Determined that `EC-Quality.mp3` was the only sound file not assigned to an active override family.
+- No additional missing sound categories were identified.
+
+#### Impact
+
+- Audio alerts restored.
+- No filtering changes.
+- No economy mapping changes.
+- No visual styling changes.
+- No minimap icon changes.
+
+Release Archive:
+
+```text
+TitanECLootFilter_v1.1.zip
+```
+
+SHA256:
+
+```text
+A7F466C8D01F3F79CF5C419B5FDB44E17AC05B589CF6FB9A6CB9DB1701C8AA03
+```
 
 Affected items include:
 
@@ -218,9 +250,9 @@ A full sound audit was completed during development and confirmed that `EC-Quali
 
 ### Current Recommendation
 
-No audio modifications are planned for v1.0.
+No audio modifications are planned for v1.1.
 
-Additional observations are being collected and tracked for future evaluation in v1.1.
+Additional observations are being collected and tracked for future evaluation in v1.2.
 
 ---
 
