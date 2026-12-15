@@ -1,24 +1,39 @@
 # Titan EC Filter v1.0 "Shwiggidy"
 
+![Version](https://img.shields.io/badge/version-v1.0-blue)
+![Status](https://img.shields.io/badge/status-active-success)
+![Path of Exile](https://img.shields.io/badge/Path%20of%20Exile-2-gold)
+
 Modernized Cartman-themed loot filter for Path of Exile 2.
 
-Titan EC Filter is built on a FilterBlade, VeryStrict, Warrior Focus export and modernized with updated economy mapping, Soul Core/Rune, Rare Jewel support, migration tooling, project documentation, and preservation of Feva's original Cartman-themed sound experience.
+Titan EC Filter is built on a FilterBlade VeryStrict Warrior Focus export and modernized with updated economy mapping, Soul Core and Rare Jewel support, migration tooling, project documentation, and preservation of Feva's original Cartman-themed sound experience.
 
-[![Watch the Original Cartman Sound Pack Showcase](https://img.youtube.com/vi/HTmtvTjyH7E/maxresdefault.jpg)](https://www.youtube.com/watch?v=HTmtvTjyH7E)
+---
 
-> Watch Feva's original Cartman sound pack showcase.
+## Video Showcase
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=HTmtvTjyH7E">
+    <img src="https://img.youtube.com/vi/HTmtvTjyH7E/maxresdefault.jpg" alt="Cartman Sound Pack Showcase">
+  </a>
+</p>
+
+<p align="center">
+  <strong>Watch Feva's Original Cartman-Themed Sound Pack Showcase</strong>
+</p>
+
+The Titan EC Filter project preserves and modernizes the original Cartman-themed audio experience created by Feva.
 
 ---
 
 ## Quick Links
 
-## Quick Links
-
 | Resource | Link |
-|-----------|-------|
+|-----------|--------|
 | Repository | [Cartman-Themed-Loot-Filter-POE2](https://github.com/smasters324-dev/Cartman-Themed-Loot-Filter-POE2) |
-| Releases | [Download Latest Release](https://github.com/smasters324-dev/Cartman-Themed-Loot-Filter-POE2/releases) |
+| Releases | [Latest Releases](https://github.com/smasters324-dev/Cartman-Themed-Loot-Filter-POE2/releases) |
 | Issues & Feedback | [GitHub Issues](https://github.com/smasters324-dev/Cartman-Themed-Loot-Filter-POE2/issues) |
+| Feva YouTube Channel | [FevaTube](https://www.youtube.com/@FevaTube) |
 
 ---
 
@@ -28,9 +43,11 @@ Titan EC Filter is built on a FilterBlade, VeryStrict, Warrior Focus export and 
 - Updated economy mapping
 - Soul Core support
 - Rare Jewel support
-- Cartman-themed audio alerts
+- Includes 36 individual Cartman-themed MP3 audio alerts
+- Cartman-themed audio experience based on Feva's original sound pack
 - Migration tooling
 - Comprehensive project documentation
+- Reusable patch library for advanced customization
 - Community-driven maintenance
 - SHA256 release verification
 
@@ -56,16 +73,16 @@ Titan EC LootFilter_v1.0.zip
 
 ## Installation
 
-1. Download the latest release from the [Releases page](https://github.com/smasters324-dev/Cartman-Themed-Loot-Filter-POE2/releases).
+1. Download the latest release from the [Releases](https://github.com/smasters324-dev/Cartman-Themed-Loot-Filter-POE2/releases) page.
 2. Extract the archive.
 3. Copy the filter files and sound assets into your Path of Exile 2 filter directory.
 4. Launch Path of Exile 2.
-5. Open Loot Filter settings.
+5. Open the Loot Filter settings.
 6. Select **Titan EC Filter**.
 
 ### Updating
 
-1. Backup or remove your previous installation.
+1. Backup or archive your previous installation.
 2. Download the latest release.
 3. Replace all filter and sound files.
 4. Verify the filter loads correctly in-game.
@@ -104,16 +121,55 @@ shasum -a 256 "Titan EC LootFilter_v1.0.zip"
 
 ## Documentation
 
-Included documentation:
+The repository includes extensive documentation to support installation, customization, maintenance, and future development.
 
-- README.txt
-- ProjectStatus.txt
-- Titan_EC_Migration_Checklist.txt
-- Titan_EC_UberStrictPlus_TestMatrix.txt
+### Core Documentation
 
-Future development planning and feedback tracking:
+- `README.txt` - Project overview, installation guidance, and release information
+- `ProjectStatus.txt` - Current project status, development history, and milestones
 
-- Titan_EC_v1.1_Notes.txt
+### Audio Documentation
+
+The Titan EC sound pack contains **36 individual MP3 files** used throughout the filter for custom loot alerts.
+
+Supporting documentation includes:
+
+- `Cartman_Sounds.txt` - Complete reference of audio cues used throughout the filter
+- `EC_SoundDictionary_v1.0.txt` - Audio asset dictionary and alert-to-file mappings
+
+The sound pack is organized under:
+
+```text
+Assets/Sounds/
+```
+
+and preserves the original sound experience created by Feva while supporting future maintenance and customization.
+
+### Development Documentation
+
+- `Titan_EC_Migration_Checklist.txt` - Migration and upgrade procedures
+- `Titan_EC_KnownIssues.txt` - Known issues, limitations, and troubleshooting information
+
+### Patch Library
+
+- `Titan_EC_Patches.txt` - Collection of reusable Path of Exile 2 loot filter override blocks, customization examples, and experimental modifications
+
+The Patch Library serves as a toolbox for advanced users who wish to customize the filter beyond the official release.
+
+Example use cases include:
+
+- Economy tier overrides
+- Visibility adjustments
+- Alternative item highlighting
+- Custom alert sound mappings
+- Experimental filter blocks
+- Community-requested customizations
+
+### Future Planning
+
+Future development feedback and release planning will be tracked through:
+
+- `Titan_EC_v1.1_Notes.txt`
 
 ---
 
@@ -123,8 +179,8 @@ An investigation was conducted into alert volume levels during v1.0 testing.
 
 ### Findings
 
-- All `CustomAlertSound` entries already use volume **300**
-- **300** is the Path of Exile filter volume maximum
+- All `CustomAlertSound` entries use volume 300
+- 300 is the Path of Exile filter volume maximum
 - Source audio files are not inherently quiet
 - Gameplay audio masking is currently the leading explanation
 
@@ -138,7 +194,7 @@ Additional observations are being collected and tracked for future evaluation in
 
 ## Community Feedback
 
-Feedback is actively encouraged.
+Community feedback is actively encouraged.
 
 Please open a GitHub Issue if you encounter:
 
@@ -155,28 +211,51 @@ Please open a GitHub Issue if you encounter:
 
 ---
 
+## Repository Structure
+
+```text
+Cartman-Themed-Loot-Filter-POE2/
+│
+├── Assets/
+│   └── Sounds/
+│       ├── 36 Cartman-themed MP3 audio files
+│       └── Custom loot alert sound assets
+│
+├── Docs/
+│   ├── Cartman_Sounds.txt
+│   ├── EC_SoundDictionary_v1.0.txt
+│   ├── ProjectStatus.txt
+│   ├── README.txt
+│   ├── Titan_EC_KnownIssues.txt
+│   ├── Titan_EC_Migration_Checklist.txt
+│   └── Titan_EC_Patches.txt
+│
+├── Filter/
+│   └── Titan_EC_VeryStrict_v1.0_RELEASE.filter
+│
+├── Releases/
+│
+├── LICENSE
+│
+└── README.md
+```
+
+The repository is organized to separate production assets, documentation, sound resources, and customization tools for easier maintenance and future development.
+
+---
+
 ## Credits
 
 ### Original Sound Pack
 
 **Feva**
 
-Creator of the original Cartman-themed loot filter sound pack.
+Creator of the original Cartman-themed sound pack.
 
 - YouTube Channel: [FevaTube](https://www.youtube.com/@FevaTube)
 - Original Showcase Video: [Watch on YouTube](https://www.youtube.com/watch?v=HTmtvTjyH7E)
 
-All credit for the original sound pack and voice assets belongs to Feva.
-
-<p align="center">
-  <a href="https://www.youtube.com/watch?v=HTmtvTjyH7E">
-    <img src="https://img.youtube.com/vi/HTmtvTjyH7E/maxresdefault.jpg" alt="Cartman Sound Pack Showcase">
-  </a>
-</p>
-
-<p align="center">
-  <strong>Watch Feva's Original Cartman Sound Pack Showcase</strong>
-</p>
+All credit for the original sound pack and voice assets belongs to Fevatesting, documentation, migration support, and ongoing maintenance.
 
 ---
 
@@ -189,25 +268,6 @@ All credit for the original sound pack and voice assets belongs to Feva.
 - Economy tier tuning
 - Documentation improvements
 - Additional testing and refinement
-
----
-
-## Repository Structure
-
-```text
-Cartman-Themed-Loot-Filter-POE2/
-├── Assets/
-│   └── Sounds/
-├── Docs/
-│   ├── README.txt
-│   ├── ProjectStatus.txt
-│   ├── Titan_EC_Migration_Checklist.txt
-│   ├── Titan_EC_UberStrictPlus_TestMatrix.txt
-│   └── Titan_EC_v1.1_Notes.txt
-├── Filter/
-│   └── Titan EC Filter.filter
-└── README.md
-```
 
 ---
 
