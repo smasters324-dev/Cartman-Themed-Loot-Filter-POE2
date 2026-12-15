@@ -1,8 +1,16 @@
 # Titan EC Filter v1.0 "Shwiggidy"
 
-![Version](https://img.shields.io/badge/version-v1.0-blue)
-![Status](https://img.shields.io/badge/status-active-success)
-![Path of Exile](https://img.shields.io/badge/Path%20of%20Exile-2-gold)
+<p align="center">
+  <a href="https://github.com/smasters324-dev/Cartman-Themed-Loot-Filter-POE2/releases">
+    <img src="https://img.shields.io/badge/version-v1.0-blue" alt="Version">
+  </a>
+  <a href="https://github.com/smasters324-dev/Cartman-Themed-Loot-Filter-POE2">
+    <img src="https://img.shields.io/badge/status-active-success" alt="Status">
+  </a>
+  <a href="https://github.com/smasters324-dev/Cartman-Themed-Loot-Filter-POE2/issues">
+    <img src="https://img.shields.io/github/issues/smasters324-dev/Cartman-Themed-Loot-Filter-POE2" alt="Issues">
+  </a>
+</p>
 
 Modernized Cartman-themed loot filter for Path of Exile 2.
 
@@ -53,15 +61,17 @@ The Titan EC Filter project preserves and modernizes the original Cartman-themed
 
 ---
 
-## Current Release
+> **Current Release:** Titan EC Filter v1.0 "Shwiggidy"
+>
+> ✅ Stable Public Release
+
+## Release Information
 
 **Version:** Titan EC Filter v1.0 "Shwiggidy"
 
 ### Release Archive
 
-```text
-Titan EC LootFilter_v1.0.zip
-```
+`Titan EC LootFilter_v1.0.zip`
 
 ### SHA256 Checksum
 
@@ -73,7 +83,7 @@ Titan EC LootFilter_v1.0.zip
 
 ## Installation
 
-1. Download the latest release from the [Releases](https://github.com/smasters324-dev/Cartman-Themed-Loot-Filter-POE2/releases) page.
+1. Download the latest release from [GitHub Releases](https://github.com/smasters324-dev/Cartman-Themed-Loot-Filter-POE2/releases).
 2. Extract the archive.
 3. Copy the filter files and sound assets into your Path of Exile 2 filter directory.
 4. Launch Path of Exile 2.
@@ -125,8 +135,8 @@ The repository includes extensive documentation to support installation, customi
 
 ### Core Documentation
 
-- `README.txt` - Project overview, installation guidance, and release information
-- `ProjectStatus.txt` - Current project status, development history, and milestones
+- `README.txt` – Project overview, installation guidance, and release information
+- `ProjectStatus.txt` – Current project status, development history, and milestones
 
 ### Audio Documentation
 
@@ -134,8 +144,8 @@ The Titan EC sound pack contains **36 individual MP3 files** used throughout the
 
 Supporting documentation includes:
 
-- `Cartman_Sounds.txt` - Complete reference of audio cues used throughout the filter
-- `EC_SoundDictionary_v1.0.txt` - Audio asset dictionary and alert-to-file mappings
+- `Cartman_Sounds.txt` – Complete reference of audio cues used throughout the filter
+- `EC_SoundDictionary_v1.0.txt` – Audio asset dictionary and alert-to-file mappings
 
 The sound pack is organized under:
 
@@ -143,16 +153,14 @@ The sound pack is organized under:
 Assets/Sounds/
 ```
 
-and preserves the original sound experience created by Feva while supporting future maintenance and customization.
-
 ### Development Documentation
 
-- `Titan_EC_Migration_Checklist.txt` - Migration and upgrade procedures
-- `Titan_EC_KnownIssues.txt` - Known issues, limitations, and troubleshooting information
+- `Titan_EC_Migration_Checklist.txt` – Migration and upgrade procedures
+- `Titan_EC_KnownIssues.txt` – Known issues, limitations, and troubleshooting information
 
 ### Patch Library
 
-- `Titan_EC_Patches.txt` - Collection of reusable Path of Exile 2 loot filter override blocks, customization examples, and experimental modifications
+- `Titan_EC_Patches.txt` – Reusable loot filter override blocks, customization examples, and experimental modifications
 
 The Patch Library serves as a toolbox for advanced users who wish to customize the filter beyond the official release.
 
@@ -179,7 +187,7 @@ An investigation was conducted into alert volume levels during v1.0 testing.
 
 ### Findings
 
-- All `CustomAlertSound` entries use volume 300
+- All `CustomAlertSound` entries use volume **300**
 - 300 is the Path of Exile filter volume maximum
 - Source audio files are not inherently quiet
 - Gameplay audio masking is currently the leading explanation
@@ -206,8 +214,9 @@ Please open a GitHub Issue if you encounter:
 - Economy tier concerns
 - Feature requests
 
-➡️ **Submit feedback here:**  
-[GitHub Issues](https://github.com/smasters324-dev/Cartman-Themed-Loot-Filter-POE2/issues)
+### Submit Feedback
+
+[Open a GitHub Issue](https://github.com/smasters324-dev/Cartman-Themed-Loot-Filter-POE2/issues)
 
 ---
 
@@ -255,15 +264,13 @@ Creator of the original Cartman-themed sound pack.
 - YouTube Channel: [FevaTube](https://www.youtube.com/@FevaTube)
 - Original Showcase Video: [Watch on YouTube](https://www.youtube.com/watch?v=HTmtvTjyH7E)
 
-All credit for the original sound pack and voice assets belongs to Fevatesting, documentation, migration support, and ongoing maintenance.
+All credit for the original Cartman-themed sound pack and voice assets belongs to Feva.
 
----
+### Project Maintenance
 
-## Roadmap
+**Scott Masters**
 
-### v1.1 (Planned)
-
-- Community feedback review
+Project modernization, economy updates, release management, testing, documentation, migration support, edback review
 - Audio masking evaluation
 - Economy tier tuning
 - Documentation improvements
@@ -273,6 +280,6 @@ All credit for the original sound pack and voice assets belongs to Fevatesting, 
 
 ## Disclaimer
 
-Path of Exile and Path of Exile 2 are trademarks of Grinding Gear Games.
+*Path of Exile* and *Path of Exile 2* are trademarks of Grinding Gear Games.
 
 This repository is a community project and is not affiliated with, endorsed by, or sponsored by Grinding Gear Games.
