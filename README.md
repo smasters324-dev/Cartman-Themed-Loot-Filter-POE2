@@ -161,16 +161,12 @@ Please open a GitHub Issue if you encounter:
 
 **Feva**
 
+Creator of the original Cartman-themed loot filter sound pack.
+
 - YouTube Channel: [FevaTube](https://www.youtube.com/@FevaTube)
-- Original Video: [Cartman Sound Pack Showcase](https://www.youtube.com/watch?v=HTmtvTjyH7E)
+- Original Showcase Video: [Watch on YouTube](https://www.youtube.com/watch?v=HTmtvTjyH7E)
 
-All credit for the original Cartman-themed sound pack belongs to Feva.
-
-### Project Maintenance
-
-**Scott Masters**
-
-Project modernization, release management, documentation, migration support, testing, and ongoing maintenance.
+All credit for the original sound pack and voice assets belongs to Feva.
 
 ---
 
