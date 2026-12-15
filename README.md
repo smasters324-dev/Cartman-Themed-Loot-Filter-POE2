@@ -2,9 +2,15 @@
 
 Modernized Cartman-themed loot filter for Path of Exile 2.
 
-Titan EC Filter is built on a FilterBlade VeryStrict Warrior Focus export and modernized with updated economy mapping, Soul Core and Rare Jewel support, migration tooling, project documentation, and preservation of Feva's original Cartman-themed sound experience.
+Titan EC Filter is built on a FilterBlade, VeryStrict, Warrior Focus export and modernized with updated economy mapping, Soul Core/Rune, Rare Jewel support, migration tooling, project documentation, and preservation of Feva's original Cartman-themed sound experience.
+
+[![Watch the Original Cartman Sound Pack Showcase](https://img.youtube.com/vi/HTmtvTjyH7E/maxresdefault.jpg)](https://www.youtube.com/watch?v=HTmtvTjyH7E)
+
+> Watch Feva's original Cartman sound pack showcase.
 
 ---
+
+## Quick Links
 
 ## Quick Links
 
@@ -27,19 +33,6 @@ Titan EC Filter is built on a FilterBlade VeryStrict Warrior Focus export and mo
 - Comprehensive project documentation
 - Community-driven maintenance
 - SHA256 release verification
-
----
-
-## Video Showcase
-
-See the original Cartman sound pack in action:
-
-[![Watch the Video](https://img.youtube.com/vi/HTmtvTjyH7E/maxresdefault.jpg)](https://www.youtube.com/watch?v=HTmtvTjyH7E)
-
-Courtesy of **Feva**.
-
-- YouTube Channel: [FevaTube](https://www.youtube.com/@FevaTube)
-- Original Video: [Cartman Sound Pack Showcase](https://www.youtube.com/watch?v=HTmtvTjyH7E)
 
 ---
 
