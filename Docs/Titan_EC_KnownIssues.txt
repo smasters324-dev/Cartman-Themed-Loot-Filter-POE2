@@ -1,0 +1,13 @@
+KNOWN ISSUES
+============
+
+v1.0
+
+None currently known.
+
+Items to monitor:
+
+- Diamond frequency for RareJewels.
+- Soul Core market changes.
+- Future Waystone scaling.
+- Future UberStrict+ migration.

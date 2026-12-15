@@ -1,0 +1,199 @@
+TITAN EC FILTER STATUS
+======================
+
+Release:
+Titan_EC_VeryStrict_v1.0_RELEASE.filter
+
+Base:
+FilterBlade
+Warrior Focus
+VeryStrict
+
+Status:
+Active Production Use
+
+--------------------------------------------------
+REVISION HISTORY
+--------------------------------------------------
+
+v1.0 RELEASE
+
+Base:
+- FilterBlade VeryStrict
+- Warrior Focus
+
+Major Changes:
+- Added Cartman sound layer.
+- Added Continue architecture to preserve visuals.
+- Built modular override layer.
+
+Category Changes:
+- Currency system integrated.
+- Keys refined (removed Bronze, Silver, Twilight).
+- Premium Essence whitelist implemented.
+- Premium Soul Core whitelist implemented.
+- RareJewel whitelist implemented.
+- Socketable tier integration implemented.
+- Unique tier integration implemented.
+
+Socketables:
+- Tier S → EC-Shiny
+- Tier A → EC-Rune
+
+Uniques:
+- T1 → EC-Shiny
+- MultiSpecialHigh → EC-Shiny
+- Overquality → EC-Exceptional
+- Oversocket → EC-Exceptional
+
+Status:
+Stable
+
+--------------------------------------------------
+CORE DESIGN
+--------------------------------------------------
+
+FilterBlade Logic
++
+FilterBlade Visuals
++
+Cartman Sound Layer
+
+Top-level overrides use:
+
+    Continue
+
+to preserve FilterBlade visuals.
+
+--------------------------------------------------
+ACTIVE SOUND CATEGORIES
+--------------------------------------------------
+
+Currency
+Keys
+Ascendency
+Waystones
+Tablets
+Omens
+Essences
+Catalysts
+Delirium
+HeavyUtility
+WombGift
+
+EC-Shiny
+EC-Rune
+EC-SoulCore
+EC-RareJewels
+EC-Exceptional
+
+--------------------------------------------------
+VALUE WHITELISTS
+--------------------------------------------------
+
+Essence:
+
+- Essence of Delirium
+- Essence of Horror
+- Essence of Hysteria
+- Essence of the Abyss
+- Essence of the Breach
+- Perfect Essence of Battle
+- Perfect Essence of Ruin
+
+Soul Core:
+
+- Atziri's Soul Core of Devotion
+- Atziri's Soul Core of Vitality
+- Atziri's Soul Core of Inoculation
+- Topotante's Soul Core of Dampening
+
+Rare Jewels:
+
+- Diamond
+- Time-Lost Diamond
+- Timeless Jewel
+
+--------------------------------------------------
+SOCKETABLE POLICY
+--------------------------------------------------
+
+Tier S Socketables:
+    EC-Shiny
+
+Notables:
+- Raven-Touched Shard
+- Jiquani's Thesis
+- Guatelitzi's Thesis
+- Quipolatl's Thesis
+- Jiquani's Soul Core of Radiance
+- Opiloti's Soul Core of Assault
+
+Tier A Socketables:
+    EC-Rune
+
+Premium Soul Core Override:
+    EC-SoulCore
+
+--------------------------------------------------
+MANUAL FILTERBLADE PATCHES
+--------------------------------------------------
+
+Reapply after every new export:
+
+- Tier S Socketables → EC-Shiny
+- Tier A Socketables → EC-Rune
+- T1 Uniques → EC-Shiny
+- MultiSpecialHigh → EC-Shiny
+- Overquality Uniques → EC-Exceptional
+- Oversocket Uniques 1 → EC-Exceptional
+- Oversocket Uniques 2 → EC-Exceptional
+
+--------------------------------------------------
+FUTURE REVIEW ITEMS
+--------------------------------------------------
+
+- Waystones
+- Essence whitelist
+- Soul Core whitelist
+- Rare Jewel whitelist
+
+Review once per league.
+
+--------------------------------------------------
+NEXT MAJOR VERSION
+--------------------------------------------------
+
+Titan_EC_UberStrict_v2.0
+
+Base:
+- Warrior Endgame
+- UberStrict+
+
+Workflow:
+1. Export fresh FilterBlade base
+2. Paste override block
+3. Reapply manual patches
+4. Run migration test matrix
+
+Expected effort:
+10–15 minutes
+
+--------------------------------------------------
+DO NOT EDIT
+--------------------------------------------------
+
+Titan_EC_VeryStrict_v1.0_RELEASE.filter
+
+Create new development versions
+for future changes.
+
+--------------------------------------------------
+FINAL ASSESSMENT
+--------------------------------------------------
+
+Dictionary      100%
+Implementation  100%
+Testing         Complete
+
+Ready for daily use.

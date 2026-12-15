@@ -1,0 +1,305 @@
+TITAN EC FILTER MIGRATION CHECKLIST
+==================================
+
+PURPOSE
+-------
+Migrate Titan EC from:
+- VeryStrict
+- UberStrict
+- UberStrict+
+
+while preserving the Cartman sound layer.
+
+=================================================================
+STEP 1 - EXPORT NEW FILTER
+=================================================================
+
+FilterBlade Settings:
+
+Class Focus:
+    Warrior Endgame
+
+Strictness:
+    UberStrict
+or
+    UberStrict+
+
+Export as:
+
+    Titan_Base.filter
+
+
+=================================================================
+STEP 2 - PASTE OVERRIDE BLOCK
+=================================================================
+
+Copy:
+
+[[0101]] TITAN EC SOUND OVERRIDES
+
+Paste near top of new export.
+
+Verify all rules still have:
+
+    Continue
+
+after their CustomAlertSound.
+
+
+=================================================================
+STEP 3 - REAPPLY MANUAL SOUND PATCHES
+=================================================================
+
+Search:
+
+tier->s !apex_stier
+
+Socketable Tier S:
+
+Replace:
+
+    PlayAlertSound 6 300
+
+with:
+
+    CustomAlertSound "EC Filter/EC-Shiny.mp3" 300
+
+
+------------------------------------------------------------
+
+Search:
+
+tier->a !currency_a
+
+Socketable Tier A:
+
+Replace:
+
+    PlayAlertSound 1 300
+
+with:
+
+    CustomAlertSound "EC Filter/EC-Rune.mp3" 300
+
+
+------------------------------------------------------------
+
+Search:
+
+tier->t1 !apex_stier
+
+T1 Unique:
+
+Replace:
+
+    PlayAlertSound 6 300
+
+with:
+
+    CustomAlertSound "EC Filter/EC-Shiny.mp3" 300
+
+
+------------------------------------------------------------
+
+Search:
+
+tier->multispecialhigh
+
+Replace:
+
+    PlayAlertSound 3 300
+
+with:
+
+    CustomAlertSound "EC Filter/EC-Shiny.mp3" 300
+
+
+------------------------------------------------------------
+
+Search:
+
+overqualityuniques
+
+Replace:
+
+    PlayAlertSound 3 300
+
+with:
+
+    CustomAlertSound "EC Filter/EC-Exceptional.mp3" 300
+
+
+------------------------------------------------------------
+
+Search:
+
+oversocketuniques1
+
+Replace:
+
+    PlayAlertSound 3 300
+
+with:
+
+    CustomAlertSound "EC Filter/EC-Exceptional.mp3" 300
+
+
+------------------------------------------------------------
+
+Search:
+
+oversocketuniques2
+
+Replace:
+
+    PlayAlertSound 3 300
+
+with:
+
+    CustomAlertSound "EC Filter/EC-Exceptional.mp3" 300
+
+
+=================================================================
+STEP 4 - ACTIVE OVERRIDES
+=================================================================
+
+Currency Layer
+--------------
+Mirror
+Divine
+Fracturing
+Hinekora's Lock
+
+Chaos
+Greater Chaos
+
+Exalted
+Greater Exalted
+
+Perfect Currency
+
+Waystones
+---------
+EC-Waystone
+
+Tablets
+--------
+EC-Tablet
+
+Ascendency
+----------
+EC-Ascendency
+
+Keys
+----
+EC-Key
+
+NO:
+    Bronze Key
+    Silver Key
+    Twilight Reliquary Key
+
+YES:
+    Gold Key
+    Cryptic Key
+    Reliquary Keys
+    Pinnacle Keys
+
+Omens
+------
+EC-AbyssalEchoes
+EC-OmenOfLight
+EC-AbyssalOmen
+
+Essences
+---------
+
+Current whitelist:
+
+    Essence of Delirium
+    Essence of Horror
+    Essence of Hysteria
+    Essence of the Abyss
+    Essence of the Breach
+
+    Perfect Essence of Battle
+    Perfect Essence of Ruin
+
+Reason:
+"Would I happily liquidate this through Ange's exchange?"
+
+
+Catalysts
+---------
+EC-RefinedCatalyst
+
+Delirium
+---------
+EC-DeliriumLiquid
+
+WombGift
+--------
+EC-WombGift
+
+HeavyUtility
+------------
+Fierce Greathelm
+Heavy Belt
+Utility Belt
+
+EC-HeavyUtility
+
+
+=================================================================
+SOUL CORE POLICY
+=================================================================
+
+Premium Soul Core Override:
+
+    Atziri's Soul Core of Devotion
+    Atziri's Soul Core of Vitality
+    Atziri's Soul Core of Inoculation
+    Topotante's Soul Core of Dampening
+
+Rule:
+
+    CustomAlertSound "EC Filter/EC-SoulCore.mp3"
+    Continue
+
+
+NOT PART OF SOULCORE:
+
+    Raven-Touched Shard
+    Jiquani's Thesis
+    Guatelitzi's Thesis
+    Quipolatl's Thesis
+    Jiquani's Soul Core of Radiance
+    Opiloti's Soul Core of Assault
+
+Reason:
+
+These belong to:
+
+    EC-Shiny
+
+because they are jackpot socketables.
+
+
+=================================================================
+RARE JEWELS POLICY
+=================================================================
+
+Current implementation:
+
+    Diamond
+    Time-Lost Diamond
+    Timeless Jewel
+
+Rule:
+
+    CustomAlertSound "EC Filter/EC-RareJewels.mp3"
+    Continue
+
+Reason:
+
+"What a pretty 

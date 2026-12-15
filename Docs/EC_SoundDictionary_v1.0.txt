@@ -1,0 +1,784 @@
+=========================================
+EC SOUND DICTIONARY
+=========================================
+
+EC-AbyssalEchoes.mp3
+
+Original Meaning:
+Omen of Abyssal Echoes
+
+Original Trigger:
+Omen of Abyssal Echoes
+
+Modern Loot Category:
+Special Omen
+
+Confidence:
+100%
+
+-----------------------------------------
+
+EC-AbyssalOmen.mp3
+
+Original Meaning:
+Premium Omen Family
+
+Original Trigger:
+Omen of Dextral Necromancy
+Omen of Putrefaction
+Omen of Sinistral Necromancy
+Omen of the Blackblooded
+Omen of the Liege
+Omen of the Sovereign
+
+Confidence:
+100%
+
+-----------------------------------------
+
+EC-AlchemyOrb.mp3
+
+Original Meaning:
+Orb of Alchemy
+
+Original Trigger:
+Orb of Alchemy
+
+Modern Loot Category:
+Alchemy Currency
+
+Confidence:
+100%
+
+-----------------------------------------
+
+EC-AnnulmentOrb.mp3
+
+Original Meaning:
+Orb of Annulment
+
+Original Trigger:
+Orb of Annulment
+
+Modern Loot Category:
+Annulment Currency
+
+Confidence:
+100%
+
+-----------------------------------------
+
+EC-ArtificersOrb.mp3
+
+Original Meaning:
+Artificer's Orb
+
+Original Trigger:
+Artificer's Orb
+
+Modern Loot Category:
+Socket/Crafting Currency
+
+Confidence:
+95%
+
+Notes:
+Follows the creator's direct-item naming convention.
+
+-----------------------------------------
+
+EC-Ascendency.mp3
+
+Original Meaning:
+Ascendancy progression
+
+Original Trigger:
+Djinn Barya
+Inscribed Ultimatum
+
+Original Filter Category:
+Trial / Ascendancy progression
+
+Modern Loot Category:
+Ascendancy progression items
+Trial items
+
+Expected Trigger:
+Djinn Barya
+Inscribed Ultimatum
+Future trial-related progression items
+
+Confidence:
+100%
+
+Notes:
+Not used for Ascendancy points directly.
+Used for items that grant access to progression content.
+
+-----------------------------------------
+
+EC-ChaosOrb.mp3
+
+Original Meaning:
+Chaos Orb
+
+Original Trigger:
+Chaos Orb
+
+Original Filter Category:
+Currency
+
+Modern Loot Category:
+Chaos Currency
+
+Expected Trigger:
+Chaos Orb
+
+Confidence:
+100%
+
+Notes:
+Literal currency mapping.
+
+-----------------------------------------
+
+EC-DeliriumLiquid.mp3
+
+Original Meaning:
+Delirium Liquids
+
+Original Trigger:
+Liquid-based Delirium currency
+
+Original Filter Category:
+Distilled Emotions / Delirium
+
+Modern Loot Category:
+Delirium Liquid Currency
+
+Confidence:
+100%
+
+Notes:
+Literal category mapping.
+
+-----------------------------------------
+
+EC-DivineOrb.mp3
+
+Original Meaning:
+Divine Orb
+
+Original Trigger:
+Divine Orb
+
+Original Filter Category:
+Currency
+
+Modern Loot Category:
+Divine Currency
+
+Expected Trigger:
+Divine Orb
+
+Confidence:
+100%
+
+Notes:
+Literal currency mapping.
+
+-----------------------------------------
+
+EC-Essence.mp3
+
+Original Meaning:
+Essences
+
+Original Trigger:
+All Essence types
+
+Includes:
+Lesser Essences
+Greater Essences
+Perfect Essences
+Special Essences
+
+Original Filter Category:
+Essence
+
+Modern Loot Category:
+Essences
+
+Expected Trigger:
+All essence variants
+
+Confidence:
+100%
+
+Notes:
+Creator intentionally grouped all essence tiers together.
+
+-----------------------------------------
+
+EC-ExaltedOrb.mp3
+
+Original Meaning:
+Exalted Orb
+
+Original Trigger:
+Exalted Orb
+
+Original Filter Category:
+Currency
+
+Modern Loot Category:
+Exalted Currency
+
+Expected Trigger:
+Exalted Orb
+
+Confidence:
+100%
+
+Notes:
+Literal currency mapping.
+
+-----------------------------------------
+
+EC-Exceptional.mp3
+
+Original Meaning:
+Exceptional crafting bases
+
+Original Filter Category:
+Exotic → Exceptional
+
+Original Trigger:
+High-quality elite bases
+High-socket elite bases
+Curated exceptional bases
+
+Modern Loot Category:
+Exceptional crafting bases
+
+Confidence:
+Very High
+
+
+-----------------------------------------
+
+EC-FracturingOrb.mp3
+
+Original Meaning:
+Fracturing Orb
+
+Original Trigger:
+Fracturing Orb
+
+Original Filter Category:
+Currency
+
+Modern Loot Category:
+Top-tier Crafting Currency
+
+Expected Trigger:
+Fracturing Orb
+
+Confidence:
+100%
+
+Notes:
+Literal currency mapping.
+
+-----------------------------------------
+
+EC-Greater.mp3
+
+Original Meaning:
+Greater-tier crafting currency
+
+Original Trigger:
+Greater Jeweller's Orb
+Greater Orb of Augmentation
+Greater Orb of Transmutation
+Greater Regal Orb
+
+Modern Loot Category:
+Greater-tier crafting currency
+
+Confidence:
+100%
+
+-----------------------------------------
+
+EC-GreaterChaosOrb.mp3
+Original Meaning:
+Greater Chaos Orb
+Original Trigger:
+Greater Chaos Orb
+
+Original Filter Category:
+Currency
+
+Modern Loot Category:
+Greater Chaos Currency
+
+Confidence:
+100%
+
+-----------------------------------------
+
+EC-GreaterExaltedOrb.mp3
+Original Meaning:
+Greater Exalted Orb
+Original Trigger:
+Greater Exalted Orb
+
+Original Filter Category:
+Currency
+
+Modern Loot Category:
+Greater Exalted Currency
+
+Confidence:
+100%
+
+-----------------------------------------
+
+EC-HeavyUtility.mp3
+
+Original Meaning:
+Go gamble
+
+Original Trigger:
+Heavy Belt
+Utility Belt
+
+Modern Loot Category:
+Premium gambling bases
+
+Confidence:
+100%
+
+-----------------------------------------
+
+EC-HinekorasLock.mp3
+
+Original Meaning:
+Hinekora's Lock
+
+Original Trigger:
+Hinekora's Lock
+
+Modern Loot Category:
+Ultra-Rare Crafting Currency
+
+Confidence:
+100%
+
+-----------------------------------------
+
+EC-Key.mp3
+
+Original Meaning:
+Keys
+
+Original Trigger:
+Bronze Key
+Silver Key
+Gold Key
+Cryptic Key
+Reliquary Keys
+
+Modern Loot Category:
+Keys
+
+Confidence:
+100%
+
+-----------------------------------------
+
+EC-Mirror.mp3
+Original Meaning:
+Mirror of Kalandra
+Modern Loot Category:
+Top Tier Currency
+Expected Trigger:
+Mirror of Kalandra
+Notes:
+
+-----------------------------------------
+
+EC-OmenOfLight.mp3
+
+Original Meaning:
+Omen of Light
+
+Original Trigger:
+Omen of Light
+
+Original Filter Category:
+Omen
+
+Modern Loot Category:
+Special Omen
+
+Confidence:
+100%
+
+Notes:
+Literal mapping.
+
+-----------------------------------------
+
+EC-OrbOfChance.mp3
+
+Original Meaning:
+Orb of Chance
+
+Original Trigger:
+Orb of Chance
+
+Modern Loot Category:
+Chance Currency
+
+Confidence:
+100%
+
+-----------------------------------------
+
+EC-Perfect.mp3
+
+Original Meaning:
+Perfect-tier crafting currency
+
+Original Filter Category:
+Perfect Currency
+
+Original Trigger:
+Perfect Orb of Augmentation
+Perfect Orb of Transmutation
+Perfect Regal Orb
+
+Modern Loot Category:
+Perfect-tier crafting currency
+
+Confidence:
+100%
+
+-----------------------------------------
+
+EC-PerfectChaosOrb.mp3
+
+Original Meaning:
+Perfect Chaos Orb
+
+Original Trigger:
+Perfect Chaos Orb
+
+Original Filter Category:
+Currency
+
+Modern Loot Category:
+Perfect Chaos Currency
+
+Expected Trigger:
+Perfect Chaos Orb
+
+Confidence:
+100%
+
+Notes:
+Literal currency mapping.
+
+
+-----------------------------------------
+
+EC-PerfectExaltedOrb.mp3
+
+Original Meaning:
+Perfect Exalted Orb
+
+Original Trigger:
+Perfect Exalted Orb
+
+Original Filter Category:
+Currency
+
+Modern Loot Category:
+Perfect Exalted Currency
+
+Expected Trigger:
+Perfect Exalted Orb
+
+Confidence:
+100%
+
+Notes:
+Top-tier exalt currency.
+
+-----------------------------------------
+
+EC-PerfectJewelerOrb.mp3
+
+Original Meaning:
+Perfect Jeweller's Orb
+
+Original Trigger:
+Perfect Jeweller's Orb
+
+Original Filter Category:
+Currency
+
+Modern Loot Category:
+Perfect Jeweller Currency
+
+Expected Trigger:
+Perfect Jeweller's Orb
+
+Confidence:
+100%
+
+Notes:
+Highest tier of Jeweller currency.
+
+-----------------------------------------
+
+EC-Quality.mp3
+
+Original Meaning:
+Quality Currency
+
+Original Trigger:
+Arcanist's Etcher
+Armourer's Scrap
+Blacksmith's Whetstone
+Gemcutter's Prism
+Glassblower's Bauble
+
+Original Filter Category:
+Quality Currency
+
+Modern Loot Category:
+Quality-improving crafting currency
+
+Expected Trigger:
+Quality currency items
+
+Confidence:
+100%
+
+Notes:
+Applies to quality-improvement crafting materials.
+
+-----------------------------------------
+
+EC-RareJewels.mp3
+
+Original Meaning:
+Premium jewel-tier loot
+
+Original Filter Category:
+Exotic Bases
+
+Original Trigger:
+Diamond
+Time-Lost Diamond
+
+Modern Loot Category:
+Premium jewels
+Exotic jewel drops
+
+Expected Trigger:
+Diamond
+Time-Lost Diamond
+Premium jewel drops
+
+Confidence:
+High
+
+-----------------------------------------
+
+EC-RefinedCatalyst.mp3
+
+Original Meaning:
+Refined Catalysts
+
+Original Trigger:
+Refined Reaver Catalyst
+Refined Sibilant Catalyst
+
+Original Filter Category:
+Catalysts (Breach)
+
+Modern Loot Category:
+Refined Catalysts
+
+Expected Trigger:
+Refined catalyst drops
+
+Confidence:
+100%
+
+
+-----------------------------------------
+
+EC-Rune.mp3
+
+Original Meaning:
+Runes
+
+Original Trigger:
+High-tier runes
+
+Includes:
+Greater Runes
+Masterwork Runes
+Perfect Runes
+
+Original Filter Category:
+Rune
+
+Modern Loot Category:
+Rune Currency
+
+Expected Trigger:
+Rune progression system
+
+Confidence:
+100%
+
+Notes:
+The creator grouped all important rune tiers under one sound.
+
+-----------------------------------------
+
+EC-Shiny.mp3
+
+Original Meaning:
+Premium chase loot
+
+Original Trigger:
+S-tier lineage gems
+Premium unique bases
+Unique Heavy Belt
+Unique Utility Belt
+
+Expected Trigger:
+S-tier unique drops
+Lineage gems
+Special premium unique bases
+
+Modern Loot Category:
+Chase uniques
+Prestige loot
+
+Confidence:
+Very High
+
+
+-----------------------------------------
+
+EC-SoulCore.mp3
+
+Original Meaning:
+Soul Cores
+
+Original Trigger:
+Soul Core variants
+
+Modern Loot Category:
+Soul Cores
+
+Confidence:
+100%
+
+-----------------------------------------
+
+EC-Tablet.mp3
+
+Original Meaning:
+Tablets
+
+Original Trigger:
+Abyss Tablet
+Breach Tablet
+Delirium Tablet
+Irradiated Tablet
+Overseer Tablet
+Ritual Tablet
+Temple Tablet
+
+Modern Loot Category:
+Tablets
+
+Confidence:
+100%
+
+-----------------------------------------
+
+EC-VaalOrb.mp3
+
+Original Meaning:
+Vaal Orb
+
+Original Trigger:
+Vaal Orb
+
+Modern Loot Category:
+Corruption Currency
+
+Confidence:
+100%
+
+-----------------------------------------
+
+EC-Waystone.mp3
+
+Original Meaning:
+Waystones
+
+Original Trigger:
+Waystones
+
+Modern Loot Category:
+Atlas Progression
+
+Confidence:
+95%
+
+Notes:
+Appears throughout Waystone progression tiers.
+
+-----------------------------------------
+
+EC-WombGift.mp3
+
+Original Meaning:
+Wombgift item
+
+Original Trigger:
+Banded Wombgift
+Lavish Wombgift
+Ornate Wombgift
+Revelatory Wombgift
+Signet Wombgift
+
+Original Filter Category:
+Wombgift
+
+Modern Loot Category:
+Wombgift
+
+Expected Trigger:
+All Wombgift variants
+
+Confidence:
+100%
+
+Notes:
+Literal sound mapping.
+
+=========================================
+END OF DICTIONARY
+=========================================

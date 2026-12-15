@@ -1,0 +1,243 @@
+=== OVERRIDE BLOCK ===
+[[0101]] TITAN EC SOUND OVERRIDES
+#===============================================================================================================
+# Custom Cartman EC sound layer
+# Built on top of FilterBlade Very Strict
+# Keep all custom sound rules here
+#===============================================================================================================
+
+Show
+    BaseType "Mirror of Kalandra"
+    CustomAlertSound "EC Filter/EC-Mirror.mp3" 300
+    Continue
+
+Show
+    BaseType "Divine Orb"
+    CustomAlertSound "EC Filter/EC-DivineOrb.mp3" 300
+    Continue
+
+Show
+    BaseType "Fracturing Orb"
+    CustomAlertSound "EC Filter/EC-FracturingOrb.mp3" 300
+    Continue
+
+Show
+    BaseType "Hinekora's Lock"
+    CustomAlertSound "EC Filter/EC-HinekorasLock.mp3" 300
+    Continue
+
+Show
+    BaseType "Perfect Chaos Orb"
+    CustomAlertSound "EC Filter/EC-PerfectChaosOrb.mp3" 300
+    Continue
+
+Show
+    BaseType "Perfect Exalted Orb"
+    CustomAlertSound "EC Filter/EC-PerfectExaltedOrb.mp3" 300
+    Continue
+
+Show
+    BaseType "Perfect Jeweller's Orb"
+    CustomAlertSound "EC Filter/EC-PerfectJewelerOrb.mp3" 300
+    Continue
+
+Show
+    BaseType "Chaos Orb"
+    CustomAlertSound "EC Filter/EC-ChaosOrb.mp3" 300
+    Continue
+
+Show
+    BaseType "Greater Chaos Orb"
+    CustomAlertSound "EC Filter/EC-GreaterChaosOrb.mp3" 300
+    Continue
+
+Show
+    BaseType "Exalted Orb"
+    CustomAlertSound "EC Filter/EC-ExaltedOrb.mp3" 300
+    Continue
+
+Show
+    BaseType "Greater Exalted Orb"
+    CustomAlertSound "EC Filter/EC-GreaterExaltedOrb.mp3" 300
+    Continue
+
+Show
+    BaseType "Orb of Alchemy"
+    CustomAlertSound "EC Filter/EC-AlchemyOrb.mp3" 300
+    Continue
+
+Show
+    BaseType "Orb of Annulment"
+    CustomAlertSound "EC Filter/EC-AnnulmentOrb.mp3" 300
+    Continue
+
+Show
+    BaseType "Orb of Chance"
+    CustomAlertSound "EC Filter/EC-OrbOfChance.mp3" 300
+    Continue
+
+Show
+    BaseType "Vaal Orb"
+    CustomAlertSound "EC Filter/EC-VaalOrb.mp3" 300
+    Continue
+
+Show
+    BaseType "Perfect Orb of Augmentation"
+    CustomAlertSound "EC Filter/EC-Perfect.mp3" 300
+    Continue
+
+Show
+    BaseType "Perfect Orb of Transmutation"
+    CustomAlertSound "EC Filter/EC-Perfect.mp3" 300
+    Continue
+
+Show
+    BaseType "Perfect Regal Orb"
+    CustomAlertSound "EC Filter/EC-Perfect.mp3" 300
+    Continue
+
+Show
+    BaseType "Greater Orb of Augmentation"
+    CustomAlertSound "EC Filter/EC-Greater.mp3" 300
+    Continue
+
+Show
+    BaseType "Greater Orb of Transmutation"
+    CustomAlertSound "EC Filter/EC-Greater.mp3" 300
+    Continue
+
+Show
+    BaseType "Greater Regal Orb"
+    CustomAlertSound "EC Filter/EC-Greater.mp3" 300
+    Continue
+
+Show
+    BaseType "Greater Jeweller's Orb"
+    CustomAlertSound "EC Filter/EC-Greater.mp3" 300
+    Continue
+
+Show
+    Class "Waystones"
+    CustomAlertSound "EC Filter/EC-Waystone.mp3" 300
+    Continue
+
+Show
+    BaseType "Abyss Tablet" "Breach Tablet" "Delirium Tablet" "Expedition Tablet" "Irradiated Tablet" "Overseer Tablet" "Ritual Tablet" "Sacred Bloom" "Temple Tablet"
+    CustomAlertSound "EC Filter/EC-Tablet.mp3" 300
+    Continue
+
+Show
+    BaseType "Djinn Barya" "Inscribed Ultimatum"
+    CustomAlertSound "EC Filter/EC-Ascendency.mp3" 300
+    Continue
+
+Show
+    BaseType "Omen of Abyssal Echoes"
+    CustomAlertSound "EC Filter/EC-AbyssalEchoes.mp3" 300
+    Continue
+
+Show
+    BaseType "Omen of Light"
+    CustomAlertSound "EC Filter/EC-OmenOfLight.mp3" 300
+    Continue
+
+Show
+    Class "Pinnacle Keys"
+    CustomAlertSound "EC Filter/EC-Key.mp3" 300
+    Continue
+
+Show
+    BaseType "Gold Key" "Cryptic Key"
+    CustomAlertSound "EC Filter/EC-Key.mp3" 300
+    Continue
+
+Show
+    BaseType "Olroth's Reliquary Key" "Ritualistic Reliquary Key" "Tangmazu's Reliquary Key" "The Arbiter's Reliquary Key" "The Trialmaster's Reliquary Key" "Xesht's Reliquary Key" "Zarokh's Reliquary Key"
+    CustomAlertSound "EC Filter/EC-Key.mp3" 300
+    Continue
+
+Show
+    BaseType "Omen of Dextral Necromancy" "Omen of Putrefaction" "Omen of Sinistral Necromancy" "Omen of the Blackblooded" "Omen of the Liege" "Omen of the Sovereign"
+    CustomAlertSound "EC Filter/EC-AbyssalOmen.mp3" 300
+    Continue
+
+Show
+    BaseType "Essence of Delirium" "Essence of Horror" "Essence of Hysteria" "Essence of the Abyss" "Essence of the Breach"
+    CustomAlertSound "EC Filter/EC-Essence.mp3" 300
+    Continue
+
+Show
+    BaseType "Perfect Essence of Battle" "Perfect Essence of Ruin"
+    CustomAlertSound "EC Filter/EC-Essence.mp3" 300
+    Continue
+
+Show
+    BaseType "Refined Reaver Catalyst" "Refined Sibilant Catalyst"
+    CustomAlertSound "EC Filter/EC-RefinedCatalyst.mp3" 300
+    Continue
+
+Show
+    BaseType "Ancient Concentrated Liquid Fear" "Ancient Concentrated Liquid Isolation" "Ancient Concentrated Liquid Suffering" "Ancient Diluted Liquid Greed" "Ancient Diluted Liquid Guilt" "Ancient Diluted Liquid Ire" "Ancient Liquid Despair" "Ancient Liquid Disgust" "Ancient Liquid Envy" "Ancient Liquid Paranoia" "Ancient Potent Liquid Contempt" "Ancient Potent Liquid Ferocity" "Ancient Potent Liquid Melancholy" "Concentrated Liquid Fear" "Concentrated Liquid Isolation" "Concentrated Liquid Suffering" "Diluted Liquid Greed" "Diluted Liquid Guilt" "Diluted Liquid Ire" "Liquid Despair" "Liquid Disgust" "Liquid Envy" "Liquid Paranoia" "Potent Liquid Contempt" "Potent Liquid Ferocity" "Potent Liquid Melancholy"
+    CustomAlertSound "EC Filter/EC-DeliriumLiquid.mp3" 300
+    Continue
+
+Show
+    BaseType "Banded Wombgift" "Lavish Wombgift" "Ornate Wombgift" "Revelatory Wombgift" "Signet Wombgift"
+    CustomAlertSound "EC Filter/EC-WombGift.mp3" 300
+    Continue
+
+Show
+    BaseType "Fierce Greathelm" "Heavy Belt" "Utility Belt"
+    CustomAlertSound "EC Filter/EC-HeavyUtility.mp3" 300
+    Continue
+
+Show
+    BaseType "Atziri's Soul Core of Devotion" "Atziri's Soul Core of Vitality" "Atziri's Soul Core of Inoculation" "Topotante's Soul Core of Dampening" 
+    CustomAlertSound "EC Filter/EC-SoulCore.mp3" 300
+    Continue
+
+Show
+    BaseType "Diamond" "Time-Lost Diamond" "Timeless Jewel"
+    CustomAlertSound "EC Filter/EC-RareJewels.mp3" 300
+    Continue
+	
+#===============================================================================================================
+
+=== SOCKETABLE PATCHES ===
+Line ~2750
+Tier S Socketables
+PlayAlertSound 6 300
+→ CustomAlertSound "EC Filter/EC-Shiny.mp3" 300
+
+Line ~2761
+Tier A Socketables
+PlayAlertSound 1 300
+→ CustomAlertSound "EC Filter/EC-Rune.mp3" 300
+
+=== UNIQUE PATCHES ===
+T1 Uniques
+→ EC-Shiny
+
+MultiSpecialHigh
+→ EC-Shiny
+
+Overquality Uniques
+→ EC-Exceptional
+
+Oversocket Uniques 1
+→ EC-Exceptional
+
+Oversocket Uniques 2
+→ EC-Exceptional
+
+=== SPECIAL OVERRIDES ===
+RareJewels
+Diamond
+Time-Lost Diamond
+Timeless Jewel
+
+SoulCore
+Atziri's Soul Core of Devotion
+Atziri's Soul Core of Vitality
+Atziri's Soul Core of Inoculation
+Topotante's Soul Core of Dampening
