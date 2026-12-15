@@ -1,8 +1,8 @@
-# Titan EC Filter v1.0 "Shwiggidy"
+# Titan EC Filter v1.1
 
 <p align="center">
   <a href="https://github.com/smasters324-dev/Cartman-Themed-Loot-Filter-POE2/releases">
-    <img src="https://img.shields.io/badge/version-v1.0-blue" alt="Version">
+    <img src="https://img.shields.io/badge/version-v1.1-blue" alt="Version">
   </a>
   <a href="https://github.com/smasters324-dev/Cartman-Themed-Loot-Filter-POE2">
     <img src="https://img.shields.io/badge/status-active-success" alt="Status">
@@ -52,6 +52,7 @@ The Titan EC Filter project preserves and modernizes the original Cartman-themed
 - Soul Core support
 - Rare Jewel support
 - Includes 36 individual Cartman-themed MP3 audio alerts
+- Quality Currency audio integration
 - Cartman-themed audio experience based on Feva's original sound pack
 - Migration tooling
 - Comprehensive project documentation
@@ -61,22 +62,22 @@ The Titan EC Filter project preserves and modernizes the original Cartman-themed
 
 ---
 
-> **Current Release:** Titan EC Filter v1.0 "Shwiggidy"
+> > **Current Release:** Titan EC Filter v1.1
 >
 > ✅ Stable Public Release
 
 ## Release Information
 
-**Version:** Titan EC Filter v1.0 "Shwiggidy"
+**Version:** Titan EC Filter v1.1
 
 ### Release Archive
 
-`Titan.EC.LootFilter_v1.0.zip`
+`TitanECLootFilter_v1.1.zip`
 
 ### SHA256 Checksum
 
 ```text
-3F119CF5A329841D14FAA684AAB9D8D60CF034544C495869DC74F025A264BAEE
+A7F466C8D01F3F79CF5C419B5FDB44E17AC05B589CF6FB9A6CB9DB1701C8AA03
 ```
 
 ---
@@ -106,7 +107,7 @@ Verify the downloaded archive before installation to ensure the file has not bee
 ### Expected SHA256
 
 ```text
-3F119CF5A329841D14FAA684AAB9D8D60CF034544C495869DC74F025A264BAEE
+A7F466C8D01F3F79CF5C419B5FDB44E17AC05B589CF6FB9A6CB9DB1701C8AA03
 ```
 
 ### Windows PowerShell
@@ -132,7 +133,7 @@ The resulting SHA256 hash should match the value listed above exactly.
 ### Expected Result
 
 ```text
-3F119CF5A329841D14FAA684AAB9D8D60CF034544C495869DC74F025A264BAEE
+A7F466C8D01F3F79CF5C419B5FDB44E17AC05B589CF6FB9A6CB9DB1701C8AA03
 ```
 
 ---
@@ -148,7 +149,7 @@ The repository includes extensive documentation to support installation, customi
 
 ### Audio Documentation
 
-The Titan EC sound pack contains **36 individual MP3 files** used throughout the filter for custom loot alerts.
+The Titan EC sound pack contains **36 individual MP3 files**, including the restored EC-Quality currency sound category introduced in v1.1.
 
 Supporting documentation includes:
 
@@ -192,6 +193,21 @@ Future development feedback and release planning will be tracked through:
 ## Audio Investigation Notes
 
 An investigation was conducted into alert volume levels during v1.0 testing.
+
+## v1.1 Maintenance Update
+
+v1.1 restores a missing Quality Currency audio override family discovered during post-release testing.
+
+Affected items include:
+
+- Blacksmith's Whetstone
+- Armourer's Scrap
+- Gemcutter's Prism
+- Glassblower's Bauble
+- Arcanist's Etcher
+
+A full sound audit was completed during development and confirmed that `EC-Quality.mp3` was the only sound asset not assigned to an active override family. No additional missing sound categories were identified.
+
 
 ### Findings
 
@@ -282,9 +298,7 @@ Project modernization, economy updates, release management, testing, documentati
 
 ---
 
-## Roadmap
-
-### v1.1 (Planned)
+### Future Development
 
 - Community feedback review
 - Audio masking evaluation
