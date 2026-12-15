@@ -2,7 +2,7 @@ TITAN EC FILTER STATUS
 ======================
 
 Release:
-Titan_EC_VeryStrict_v1.0_RELEASE.filter
+Titan_EC_VeryStrict_v1.1.filter
 
 Base:
 FilterBlade
@@ -49,6 +49,68 @@ Uniques:
 Status:
 Stable
 
+a ProjectStatus.txt-style update that matches the formatting and tone of the rest of the file:
+
+--------------------------------------------------
+v1.1 DEVELOPMENT
+--------------------------------------------------
+ 
+Branch:
+Titan_EC_VeryStrict_v1.1_DEV.filter
+ 
+Status:
+Active Development
+ 
+Changes:
+- Added Quality Currency override family.
+- Restored EC-Quality audio assignments.
+- Preserved Continue architecture.
+- No visual modifications.
+ 
+Affected Items:
+- Blacksmith's Whetstone
+- Armourer's Scrap
+- Gemcutter's Prism
+- Glassblower's Bauble
+- Arcanist's Etcher
+ 
+Root Cause:
+Quality Currency items were omitted from the
+custom audio override layer during migration.
+ 
+Audit Results:
+- Full sound asset audit completed.
+- EC-Quality was the only sound file not
+  assigned to an active override section.
+- No other missing sound families identified.
+- Sound dictionary verified against implementation.
+ 
+Impact:
+- Audio only.
+- Visibility unaffected.
+- Styling unaffected.
+- Economy mapping unaffected.
+- Minimap icons unaffected.
+ 
+Resolution:
+Added dedicated Quality Currency override block:
+ 
+    CustomAlertSound
+        EC Filter/EC-Quality.mp3
+ 
+Current Status:
+Fixed in development branch.
+ 
+Pending:
+Additional gameplay validation and broader
+v1.1 playtesting before release.
+ 
+Expected v1.1 Changes:
+- Quality Currency audio restored.
+- Documentation updated.
+- Known Issues updated.
+- Release notes updated.
+ 
 --------------------------------------------------
 CORE DESIGN
 --------------------------------------------------
