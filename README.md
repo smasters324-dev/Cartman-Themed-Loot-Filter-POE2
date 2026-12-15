@@ -264,9 +264,8 @@ Cartman-Themed-Loot-Filter-POE2/
 │   └── Titan_EC_Patches.txt
 │
 ├── Filter/
-│   └── Titan_EC_VeryStrict_v1.0_RELEASE.filter
-│
-├── Releases/
+│   ├── Titan_EC_VeryStrict_v1.0_RELEASE.filter
+│   └── Titan_EC_VeryStrict_v1.1_RELEASE.filter
 │
 ├── LICENSE
 │
