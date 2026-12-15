@@ -168,6 +168,16 @@ Creator of the original Cartman-themed loot filter sound pack.
 
 All credit for the original sound pack and voice assets belongs to Feva.
 
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=HTmtvTjyH7E">
+    <img src="https://img.youtube.com/vi/HTmtvTjyH7E/maxresdefault.jpg" alt="Cartman Sound Pack Showcase">
+  </a>
+</p>
+
+<p align="center">
+  <strong>Watch Feva's Original Cartman Sound Pack Showcase</strong>
+</p>
+
 ---
 
 ## Roadmap
