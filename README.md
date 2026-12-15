@@ -1,6 +1,3 @@
-post that as a txt so i can copy it
-
-
 # Titan EC Filter v1.0 "Shwiggidy"
  
 Modernized Cartman-themed loot filter for Path of Exile 2.
