@@ -82,6 +82,11 @@ Show
     Continue
 
 Show
+    BaseType "Blacksmith's Whetstone" "Armourer's Scrap" "Glassblower's Bauble" "Gemcutter's Prism" "Arcanist's Etcher"
+    CustomAlertSound "EC Filter/EC-Quality.mp3" 300
+    Continue
+
+Show
     BaseType "Perfect Orb of Augmentation"
     CustomAlertSound "EC Filter/EC-Perfect.mp3" 300
     Continue
