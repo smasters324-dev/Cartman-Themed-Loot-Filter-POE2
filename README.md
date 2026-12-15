@@ -8,11 +8,21 @@ Titan EC Filter is built on a FilterBlade VeryStrict Warrior Focus export and up
 
 REPOSITORY
 
-GitHub Repository:
-https://github.com/smasters324-dev/Titan-EC-Filter
+GitHub Repository
 
-Issues and feature requests can be submitted through the repository Issues section.
- 
+https://github.com/smasters324-dev/Cartman-Themed-Loot-Filter-POE2
+
+Modernized Cartman-themed loot filter for Path of Exile 2 built from a
+FilterBlade VeryStrict Warrior Focus base. Features updated economy mapping,
+Soul Core and Rare Jewel support, documentation, migration tooling, and full
+credit to Feva's original Cartman sound pack.
+
+Source code, documentation, releases, issue tracking, and future development
+planning are maintained through the GitHub repository.
+
+Community feedback, bug reports, and feature requests are welcome through the
+GitHub Issues section.
+
 --------------------------------------------------------------------------------
  
 FEATURES
