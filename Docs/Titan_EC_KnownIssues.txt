@@ -11,3 +11,79 @@ Items to monitor:
 - Soul Core market changes.
 - Future Waystone scaling.
 - Future UberStrict+ migration.
+
+========================================================================
+KNOWN ISSUES UPDATE
+========================================================================
+
+Version: Titan EC Filter v1.1 Development Branch
+Status: Resolved / Pending Release
+
+QUALITY CURRENCY AUDIO OVERRIDE AUDIT
+
+Issue
+-----
+
+Several quality currency items displayed correctly but did not trigger
+the intended Cartman audio alert.
+
+Affected Items
+--------------
+
+- Blacksmith's Whetstone
+- Armourer's Scrap
+- Gemcutter's Prism
+- Glassblower's Bauble
+- Arcanist's Etcher
+
+Symptoms
+--------
+
+- Item visibility worked correctly.
+- Item styling worked correctly.
+- Expected EC-Quality.mp3 alert did not play.
+
+Root Cause
+----------
+
+The Quality Currency override family was omitted during migration of the
+custom audio override layer.
+
+Findings
+--------
+
+A complete review of all custom sound assignments was performed.
+
+Results:
+
+- EC-Quality.mp3 was the only sound file not assigned to an active
+  override section.
+- All other custom audio assets were successfully mapped and functioning
+  as intended.
+- No additional missing sound families were identified.
+
+Resolution
+----------
+
+Added a dedicated Quality Currency override block assigning:
+
+    EC Filter/EC-Quality.mp3
+
+to the affected quality currency items.
+
+Impact
+------
+
+Low
+
+This issue affected audio notification behavior only.
+
+Item visibility, styling, minimap icons, economy mapping, and filter
+functionality were not affected.
+
+Current Status
+--------------
+
+Fixed in v1.1 development branch.
+
+Pending additional playtesting prior to public release.
