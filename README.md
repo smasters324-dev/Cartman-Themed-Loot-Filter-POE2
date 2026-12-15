@@ -3,6 +3,15 @@
 Modernized Cartman-themed loot filter for Path of Exile 2.
  
 Titan EC Filter is built on a FilterBlade VeryStrict Warrior Focus export and updated with economy mapping refinements, premium item support, documentation, migration tooling, and preservation of the original Cartman-themed sound experience.
+
+--------------------------------------------------------------------------------
+
+REPOSITORY
+
+GitHub Repository:
+https://github.com/smasters324-dev/Titan-EC-Filter
+
+Issues and feature requests can be submitted through the repository Issues section.
  
 --------------------------------------------------------------------------------
  
