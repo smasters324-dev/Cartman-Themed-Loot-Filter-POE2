@@ -37,7 +37,7 @@ The Titan EC Filter project preserves and modernizes the original Cartman-themed
 ## Quick Links
 
 | Resource | Link |
-|-----------|--------|
+|-----------|------|
 | Repository | [Cartman-Themed-Loot-Filter-POE2](https://github.com/smasters324-dev/Cartman-Themed-Loot-Filter-POE2) |
 | Releases | [Latest Releases](https://github.com/smasters324-dev/Cartman-Themed-Loot-Filter-POE2/releases) |
 | Issues & Feedback | [GitHub Issues](https://github.com/smasters324-dev/Cartman-Themed-Loot-Filter-POE2/issues) |
@@ -71,7 +71,7 @@ The Titan EC Filter project preserves and modernizes the original Cartman-themed
 
 ### Release Archive
 
-`Titan EC LootFilter_v1.0.zip`
+`Titan.EC.LootFilter_v1.0.zip`
 
 ### SHA256 Checksum
 
@@ -112,36 +112,22 @@ Verify the downloaded archive before installation to ensure the file has not bee
 ### Windows PowerShell
 
 ```powershell
-Get-FileHash "<downloaded-zip-file>" -Algorithm SHA256
+Get-FileHash "Titan.EC.LootFilter_v1.0.zip" -Algorithm SHA256
 ```
 
 ### Linux
 
 ```bash
-sha256sum "<downloaded-zip-file>"
+sha256sum "Titan.EC.LootFilter_v1.0.zip"
 ```
 
 ### macOS
 
 ```bash
-shasum -a 256 "<downloaded-zip-file>"
+shasum -a 256 "Titan.EC.LootFilter_v1.0.zip"
 ```
 
 The resulting SHA256 hash should match the value listed above exactly.
-
-### Example
-
-If your downloaded release file is named:
-
-```text
-Titan EC LootFilter_v1.0.zip
-```
-
-then the command would be:
-
-```powershell
-Get-FileHash "Titan EC LootFilter_v1.0.zip" -Algorithm SHA256
-```
 
 ### Expected Result
 
@@ -238,7 +224,7 @@ Please open a GitHub Issue if you encounter:
 
 ### Submit Feedback
 
-[Open a GitHub Issue](https://github.com/smasters324-dev/Cartman-Themed-Loot-Filter-POE2/issues)
+👉 [Open a GitHub Issue](https://github.com/smasters324-dev/Cartman-Themed-Loot-Filter-POE2/issues)
 
 ---
 
@@ -292,7 +278,15 @@ All credit for the original Cartman-themed sound pack and voice assets belongs t
 
 **Scott Masters**
 
-Project modernization, economy updates, release management, testing, documentation, migration support, edback review
+Project modernization, economy updates, release management, testing, documentation, migration support, and ongoing maintenance.
+
+---
+
+## Roadmap
+
+### v1.1 (Planned)
+
+- Community feedback review
 - Audio masking evaluation
 - Economy tier tuning
 - Documentation improvements
