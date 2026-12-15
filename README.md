@@ -101,24 +101,46 @@ The Titan EC Filter project preserves and modernizes the original Cartman-themed
 
 ## File Integrity Verification
 
-Verify downloads before installation.
+Verify the downloaded archive before installation to ensure the file has not been modified or corrupted.
+
+### Expected SHA256
+
+```text
+3F119CF5A329841D14FAA684AAB9D8D60CF034544C495869DC74F025A264BAEE
+```
 
 ### Windows PowerShell
 
 ```powershell
-Get-FileHash "Titan EC LootFilter_v1.0.zip" -Algorithm SHA256
+Get-FileHash "<downloaded-zip-file>" -Algorithm SHA256
 ```
 
 ### Linux
 
 ```bash
-sha256sum "Titan EC LootFilter_v1.0.zip"
+sha256sum "<downloaded-zip-file>"
 ```
 
 ### macOS
 
 ```bash
-shasum -a 256 "Titan EC LootFilter_v1.0.zip"
+shasum -a 256 "<downloaded-zip-file>"
+```
+
+The resulting SHA256 hash should match the value listed above exactly.
+
+### Example
+
+If your downloaded release file is named:
+
+```text
+Titan EC LootFilter_v1.0.zip
+```
+
+then the command would be:
+
+```powershell
+Get-FileHash "Titan EC LootFilter_v1.0.zip" -Algorithm SHA256
 ```
 
 ### Expected Result
