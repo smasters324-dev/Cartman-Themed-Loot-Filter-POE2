@@ -30,6 +30,19 @@ Titan EC Filter is built on a FilterBlade VeryStrict Warrior Focus export and mo
 
 ---
 
+## Video Showcase
+
+See the original Cartman sound pack in action:
+
+[![Watch the Video](https://img.youtube.com/vi/HTmtvTjyH7E/maxresdefault.jpg)](https://www.youtube.com/watch?v=HTmtvTjyH7E)
+
+Courtesy of **Feva**.
+
+- YouTube Channel: [FevaTube](https://www.youtube.com/@FevaTube)
+- Original Video: [Cartman Sound Pack Showcase](https://www.youtube.com/watch?v=HTmtvTjyH7E)
+
+---
+
 ## Current Release
 
 **Version:** Titan EC Filter v1.0 "Shwiggidy"
